@@ -1,9 +1,9 @@
 === Paid Memberships Pro - Member Directory Add On ===
 Contributors: strangerstudios
 Tags: pmpro, paid memberships pro, members, directory
-Requires at least: 5.2
-Tested up to: 7.1
-Stable tag: 2.3.4
+Requires at least: 6.6
+Tested up to: 7.2
+Stable tag: 2.4.1
 
 Add a robust Member Directory and Profiles to Your Membership Site - with attributes to customize the display.
 
@@ -72,12 +72,24 @@ Please post it in the issues section of GitHub and we'll fix it as soon as we ca
 Please visit our premium support site at http://www.paidmembershipspro.com for more documentation and our support forums.
 
 == Changelog ==
-= 2.4 =
+= TBD =
 * ENHANCEMENT: Migrated the Google Map markers to the AdvancedMarkerElement API, which replaces the deprecated google.maps.Marker API. Set a Google Map ID in Memberships > Settings > Advanced to use it, otherwise the classic markers are still used. #232 (@faisalahammad)
 * ENHANCEMENT: Added a "Google Maps Map ID" field to the PMPro Advanced Settings and the new `pmpromd_maps_map_id` filter. #232 (@faisalahammad)
 * ENHANCEMENT: Replaced the bundled marker clusterer with the @googlemaps/markerclusterer library, which works with both the classic and advanced markers. #230 (@faisalahammad)
 * ENHANCEMENT: Marker clusters now draw their own circular icons instead of the bundled cluster images. Clusters are blue, and turn red when they hold more markers than usual. The new `pmpromd_maps_cluster_options` filter can adjust the clustering zoom and radius. #230 (@faisalahammad)
 * BUG FIX: Fixed a race condition where the map could fail to load with "pmpromd_init_map is not a function" when the Google Maps API loaded before our map script. #232 (@faisalahammad)
+
+= 2.4.1 - 2026-12-16 =
+* ENHANCEMENT: Updated the Directory and Profile blocks to block API version 3 for compatibility with the iframed block editor. #249 (@kimcoleman)
+* ENHANCEMENT: Updated the block build tools and raised the minimum WordPress version to 6.6, which the blocks already needed. #250 (@dparker1005)
+
+= 2.4 - 2026-12-07 =
+* SECURITY: Directories and profiles now only show and search registered User Fields that aren't admin-only, plus first name, last name, nickname and bio. #248 (@dparker1005)
+* SECURITY: Removed the output of the deprecated `show_billing` and `show_phone` profile attributes. #248 (@dparker1005)
+* SECURITY: Only users with the `pmpro_memberslist` capability can render the Directory and Profile blocks through the REST block renderer. #248 (@dparker1005)
+* SECURITY: Improved removal of the Directory and Profile shortcodes from content saved by users who can't edit users. #248 (@dparker1005)
+* BUG FIX: Fixed an issue where ordering the directory by Join Date showed no results. #246 (@dparker1005)
+* BUG FIX: Search results now use the directory's limit instead of always showing 10 results per page. #247 (@dparker1005)
 
 = 2.3.4 - 2026-11-11 =
 * SECURITY: Fixed issues where users without the `edit_users` capability could still save working Directory or Profile shortcodes or blocks by adding HTML that is removed on save, nesting the shortcode in its own name, using an opening and closing block, or adding post meta. #245 (@dparker1005)

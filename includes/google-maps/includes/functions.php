@@ -47,7 +47,7 @@ function pmpromd_show_google_map( $attributes, $members ) {
 	 * The Google Map ID used for this map. The Map ID is required by the newer AdvancedMarkerElement API,
 	 * and it also lets Google apply cloud based styling to the map.
 	 *
-	 * @since 2.4
+	 * @since TBD
 	 *
 	 * @param string $google_map_id The Google Map ID.
 	 * @param array $attributes The attributes passed to the map.
@@ -213,7 +213,7 @@ function pmpromd_show_google_map( $attributes, $members ) {
 		 * the clustering library was replaced. These defaults keep that behavior instead of the
 		 * library defaults, which keep markers clustered until zoom level 16.
 		 *
-		 * @since 2.4
+		 * @since TBD
 		 *
 		 * @param array $cluster_options The clustering options. Supports 'maxZoom' and 'radius'.
 		 * @param string $map_id The ID of the map.
